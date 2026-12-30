@@ -1,95 +1,164 @@
 <div align="center">
 
-# 🎓 Creative Classes
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B4A,55:1E3A5F,100:F47B35&height=210&section=header&text=Creative%20Classes&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Multi-Tenant%20Coaching%20Institute%20Management%20%26%20Learning%20Platform&descSize=17&descAlignY=62&animation=fadeIn" alt="Creative Classes Header" width="100%" />
 
-**Modern Multi-Tenant Coaching Institute Management & Learning Platform**  
-*Dighi, Pune • Offline, Online Live & Hybrid Education*
+<!-- Badges Row 1: Platform -->
+<p>
+  <img src="https://img.shields.io/badge/Dighi%2C%20Pune-142B4A?style=flat-square&logo=googlemaps&logoColor=F47B35" alt="Location" />
+  <img src="https://img.shields.io/badge/Modes-Offline%20%7C%20Online%20Live%20%7C%20Hybrid-F47B35?style=flat-square" alt="Modes" />
+  <img src="https://img.shields.io/badge/Architecture-Multi--Tenant%20RBAC-0EA5E9?style=flat-square" alt="Architecture" />
+  <img src="https://img.shields.io/badge/Docs-13%20Master%20Modules-10B981?style=flat-square" alt="Documentation" />
+</p>
 
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![AWS](https://img.shields.io/badge/AWS_S3_%26_Hosting-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+<!-- Badges Row 2: Tech Stack -->
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/AWS_S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS S3" />
+</p>
 
-![Creative Classes Hero Banner](assets/ppt/image-4-1.png)
+<!-- Quick Navigation -->
+<p>
+  <a href="#-about-the-platform"><b>Overview</b></a> •
+  <a href="#-platform-previews"><b>Platform Previews</b></a> •
+  <a href="#-system-architecture"><b>Architecture</b></a> •
+  <a href="#-technology-stack--skills"><b>Tech Stack</b></a> •
+  <a href="#-security--multi-tenancy"><b>Security</b></a> •
+  <a href="#-wireframes-gallery"><b>Wireframes</b></a> •
+  <a href="#-documentation-pack"><b>Docs</b></a> •
+  <a href="#-run-the-live-preview"><b>Run Preview</b></a>
+</p>
+
+<br />
+
+<img src="assets/ppt/image-4-1.png" alt="Creative Classes Hero Banner" width="100%" />
 
 </div>
 
 ---
 
-## 📌 Overview
+## 🎯 About the Platform
 
-**Creative Classes** is a full-stack, multi-tenant coaching institute platform engineered to power **Offline Classroom, Online Live, and Hybrid** learning experiences for school students (Classes 8–10, State Board / CBSE / ICSE) and competitive exam aspirants (**Class 11–12 Science, IIT-JEE, NEET, and MHT-CET**).
+**Creative Classes** is an enterprise-ready, **multi-tenant coaching institute management & learning platform** built for **Offline Classroom, Online Live, and Hybrid** education in **Dighi, Pune**.
 
-This repository contains the complete **Master Documentation Pack**, **System Architecture**, **MongoDB/Mongoose Data Models**, **API Specifications**, **UI/UX Wireframes & Design System**, **Sales Proposal**, and **Phased Implementation Plan**.
+It serves school students (**Classes 8–10 • State Board / CBSE / ICSE**) and competitive exam aspirants (**Class 11–12 Science • IIT-JEE • NEET • MHT-CET**) through four unified, role-based web portals—backed by a complete engineering documentation pack covering PRD, SRS, SOW, SOP, HLD, MongoDB schema, API specs, UI/UX wireframes, QA test plans, and AWS deployment runbooks.
+
+<div align="center">
+
+| 🌐 **4 Unified Portals** | 📚 **13 Master Spec Modules** | 🔐 **Strict Multi-Tenancy** | 🚀 **3 Learning Modes** |
+| :---: | :---: | :---: | :---: |
+| Public • Admin • Teacher • Student | PRD to Deployment Runbook | Server-Side `tenantId` & `branchId` | Offline • Online Live • Hybrid |
+
+</div>
 
 ---
 
 ## ✨ Platform Previews
 
-### 🌐 Public Website & Course Catalog
-A conversion-focused public website with dynamic announcement ticker CMS, course filtering by programme (`School 8–10`, `Class 11–12 Science`, `JEE`, `NEET`, `MHT-CET`, `Integrated`), enquiry capture, and student login.
-
-![Explore Our Courses](assets/ppt/image-5-1.png)
-
----
-
-### 🛡️ Admin Portal
-Centralized institute operations with real-time KPI cards, enrollment growth analytics, live **Website Announcement Ticker CMS**, batch & admissions management, fees, payments, attendance, exams, results, notifications, and careers.
-
-![Admin Portal Overview](assets/ppt/image-6-1.png)
-
----
-
-### 👨‍🏫 Teacher Portal
-Purpose-built for faculty to manage assigned batches, mark interactive **Quick Attendance**, upload study materials & DPPs, assign homework, host live classes, publish recorded lectures, and track student performance reports.
-
-![Teacher Portal My Batches](assets/ppt/image-7-1.png)
-
----
-
-### 🎒 Student Portal
-Unified student workspace showing attendance rate, active courses, upcoming exams, fee status with receipt downloads, next **Live Class** join card, weekly timetable, and subject-wise attendance progress bars.
-
-![Student Portal Overview](assets/ppt/image-8-1.png)
-
----
-
-## 🛠️ Approved Technology Stack
-
-| Layer | Technology | Purpose |
-| :--- | :--- | :--- |
-| **Frontend** | **React + Next.js + TypeScript** | SSR/SSG public website and interactive role-based portals |
-| **Styling** | **Tailwind CSS** | Responsive, utility-first design system |
-| **Backend** | **Node.js + TypeScript** | REST API, business logic, RBAC & tenant isolation |
-| **Database** | **MongoDB Atlas + Mongoose ODM** | Multi-tenant document storage with strict schema validation |
-| **Cache & Jobs** | **Redis** | Caching, rate limiting & background job processing |
-| **File Storage** | **AWS S3** (private buckets) | Short-lived authorized access to study materials & receipts |
-| **Cloud Hosting** | **AWS** | Scalable production infrastructure & deployment |
-| **Payments** | **Razorpay / Cashfree** *(pending approval)* | Online fee collection & webhook reconciliation |
-| **Email** | **Amazon SES / Resend** *(pending approval)* | Transactional notifications, receipts & alerts |
-
-> **Note:** Approved database stack (updated 26 December 2026) is **MongoDB Atlas with Mongoose**. Legacy PostgreSQL design files are archived solely for reference under `06 - ERD and Database Schema/archive - legacy PostgreSQL/`.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Public Website & Course Catalog</h3>
+      <p>Conversion-focused landing page with running announcement ticker CMS, programme filtering (<code>School 8–10</code>, <code>Class 11–12 Science</code>, <code>JEE</code>, <code>NEET</code>, <code>MHT-CET</code>, <code>Integrated</code>), enquiry capture, and student login.</p>
+      <img src="assets/ppt/image-5-1.png" alt="Explore Our Courses" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Admin Portal</h3>
+      <p>Centralized operations dashboard with real-time KPIs, enrollment growth analytics, live <b>Website Announcement Ticker CMS</b>, admissions pipeline, fees, payments, batches, exams, results, and careers.</p>
+      <img src="assets/ppt/image-6-1.png" alt="Admin Portal Overview" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👨‍🏫 Teacher Portal</h3>
+      <p>Purpose-built faculty workspace for assigned batches, interactive <b>Quick Attendance Marker</b>, study materials & DPPs, homework tracking, live classes, recorded lectures, marks, and performance reports.</p>
+      <img src="assets/ppt/image-7-1.png" alt="Teacher Portal My Batches" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎒 Student Portal</h3>
+      <p>Unified learner dashboard featuring attendance rate, active courses, upcoming exams, fee status with receipt downloads, next <b>Live Class</b> join card, weekly timetable, and subject-wise progress bars.</p>
+      <img src="assets/ppt/image-8-1.png" alt="Student Portal Overview" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🔐 Security & Multi-Tenancy Architecture
+## 🏗️ System Architecture
 
-- **Strict Tenant & Branch Isolation:** Every institute-owned MongoDB document carries a required `tenantId`; branch-scoped records also include `branchId`.
-- **Server-Side Scope Derivation:** Tenant and branch context is derived strictly from authenticated server-side sessions—never from untrusted request bodies, query params, or browser state.
-- **Deny-by-Default Authorization:** Role-based access control (RBAC) enforced on every API route, aggregation, export, background job, and file-access decision.
-- **NoSQL Injection Prevention:** Strict DTO validation; raw request payloads are never passed directly into MongoDB filters or update operators.
-- **Private Asset Delivery:** Student files and receipts remain private in AWS S3 and are served only via short-lived, authorized URLs.
-- **Auditability & Data Safety:** Central Admin cross-tenant actions are explicitly permissioned and audited. Sandbox payment credentials and synthetic data are used prior to production approval.
+```mermaid
+flowchart LR
+    subgraph Clients["Role-Based Web Portals (Next.js + React + TS)"]
+        P[Public Website]
+        A[Admin Portal]
+        T[Teacher Portal]
+        S[Student Portal]
+    end
+
+    subgraph API["Backend API Layer (Node.js + TypeScript)"]
+        GW[Auth, Rate Limiting & DTO Validation]
+        RBAC[RBAC & Server-Side Tenant Scope]
+        SVC[Domain Services & Audit Logging]
+    end
+
+    subgraph Data["Data, Cache & Cloud Services"]
+        MDB[(MongoDB Atlas\nMongoose ODM)]
+        RED[(Redis\nCache & Jobs)]
+        S3[(AWS S3\nPrivate Bucket)]
+        PAY[Razorpay / Cashfree\nPayments]
+        MAIL[SES / Resend\nEmail Alerts]
+    end
+
+    Clients --> GW --> RBAC --> SVC
+    SVC --> MDB
+    SVC --> RED
+    SVC --> S3
+    SVC --> PAY
+    SVC --> MAIL
+```
+
+---
+
+## 🛠️ Technology Stack & Skills
+
+| Category | Technologies & Capabilities |
+| :--- | :--- |
+| **Frontend & UI** | `React` `Next.js` `TypeScript` `Tailwind CSS` `Responsive Design` `Lucide Icons` `Component Architecture` |
+| **Backend & API** | `Node.js` `TypeScript` `REST API Design` `DTO Validation` `RBAC Authorization` `Audit Logging` `Rate Limiting` |
+| **Database** | `MongoDB Atlas` `Mongoose ODM` `Multi-Tenant Schema Design` `Indexing` `Idempotent Migrations` |
+| **Cache & Async** | `Redis` `Background Jobs` `Caching Strategies` |
+| **Cloud & Storage** | `AWS Hosting` `AWS S3 (Private Signed URLs)` `Deployment Runbooks` `Environment Governance` |
+| **Integrations** | `Razorpay / Cashfree` *(pending approval)* • `Amazon SES / Resend` *(pending approval)* |
+| **Engineering & QA** | `PRD/SRS/HLD/ERD Authoring` `API Contracts` `Test Plans & Checklists` `Git Workflow` |
+
+> **Database Decision (26 Dec 2026):** The approved production database is **MongoDB Atlas with Mongoose ODM**. Legacy PostgreSQL design documents are retained only for historical reference inside `06 - ERD and Database Schema/archive - legacy PostgreSQL/`.
+
+---
+
+## 🔐 Security & Multi-Tenancy
+
+Every line of production code follows the mandatory rules in [`AGENT_INSTRUCTIONS.md`](Creative_Classes_Master_Pack_Rebuild/AGENT_INSTRUCTIONS.md):
+
+- **Strict Tenant & Branch Isolation** — Every institute-owned document requires `tenantId`; branch-scoped records also require `branchId`.
+- **Zero-Trust Context** — Tenant and branch scope are derived exclusively from authenticated server-side sessions, never from client payloads or query params.
+- **Deny-by-Default Authorization** — RBAC enforced across every API route, aggregation, export, background job, and file-access decision.
+- **NoSQL Injection Defense** — Strict DTO validation; raw request objects are never passed directly into MongoDB filters or update operators.
+- **Private Asset Security** — Student documents, DPPs, and fee receipts live in private **AWS S3** buckets with short-lived signed access.
+- **Auditability & Safe Rollouts** — Cross-tenant Central Admin actions are explicitly permissioned and audited; sandbox credentials and synthetic data are used prior to production approval.
 
 ---
 
 ## 🧩 Wireframes Gallery
 
-Low-fidelity structural wireframes included in the master design pack:
+<details>
+<summary><b>Click to expand all 6 low-fidelity UI/UX wireframes</b></summary>
+<br />
 
 | Public Home | Course Admission |
 | :---: | :---: |
@@ -103,14 +172,22 @@ Low-fidelity structural wireframes included in the master design pack:
 | :---: | :---: |
 | ![Student Dashboard Wireframe](Creative_Classes_Master_Pack_Rebuild/08%20-%20UI%20UX%20Wireframes%20and%20Design%20System/wireframe_student_dashboard.png) | ![Student Mobile Wireframe](Creative_Classes_Master_Pack_Rebuild/08%20-%20UI%20UX%20Wireframes%20and%20Design%20System/wireframe_student_mobile.png) |
 
+</details>
+
 ---
 
-## 📂 Repository Structure
+## 📚 Documentation Pack
+
+<details>
+<summary><b>Click to expand the full repository map</b></summary>
+<br />
 
 ```text
 CreativeClass/
 ├── assets/
-│   └── ppt/                                         # Extracted UI preview visuals from the Sales Proposal
+│   └── ppt/                                         # Extracted high-res UI preview visuals from PPT
+├── preview/                                         # Standalone Vite + React interactive UI preview
+├── Creative Classes Platform Preview.jsx            # Source single-file preview component
 ├── Creative_Classes_Sales_Proposal.pptx             # Executive Sales Proposal deck
 ├── Creative_Classes_Infrastructure_Cost_Estimate_AWS.docx
 ├── Creative_Classes_Intermediate_Advanced_Packages.docx
@@ -132,23 +209,42 @@ CreativeClass/
     └── 13 - Master Implementation Plan/             # Phased software implementation roadmap
 ```
 
+</details>
+
 ---
 
-## 🚀 Implementation Governance
+## 💻 Run the Live Preview
 
-All development follows the phased roadmap in `Creative_Classes_Master_Pack_Rebuild/13 - Master Implementation Plan/` and the mandatory engineering standards in [`AGENT_INSTRUCTIONS.md`](Creative_Classes_Master_Pack_Rebuild/AGENT_INSTRUCTIONS.md):
+An interactive React preview of all four portals (Public, Admin, Teacher, Student) is included in `preview/`:
 
-1. Review linked PRD, SRS, HLD, MongoDB schema, API, and UI/UX specs before each phase.
-2. Implement Mongoose models, indexes, and idempotent migrations.
-3. Build validated backend DTOs, services, controllers, routes, and RBAC checks.
-4. Integrate responsive frontend screens and states.
-5. Enforce audit logging, tenant/branch isolation, and automated test coverage.
-6. Verify tests, lint, TypeScript checks, and production build before advancing.
+```powershell
+cd preview
+npm install
+npm run dev
+```
+
+Open **`http://localhost:5173/`** in your browser to explore the UI, switch between portals, test the announcement ticker CMS, and mark attendance.
+
+---
+
+## 🗺️ Implementation Governance
+
+Development follows the phased roadmap in `Creative_Classes_Master_Pack_Rebuild/13 - Master Implementation Plan/`:
+
+- [x] **Phase 0:** Master Documentation Pack (PRD, SRS, SOW, SOP, HLD, MongoDB Schema, API Spec, UI/UX Wireframes)
+- [x] **Preview:** Interactive UI/UX Prototype (`preview/`) & Executive Sales Proposal
+- [ ] **Phase 1:** Core Backend Setup, Auth, Tenant/Branch Isolation & Mongoose Models
+- [ ] **Phase 2:** Public Website, Admissions, Batches & Admin Portal CMS
+- [ ] **Phase 3:** Teacher & Student Portals (Attendance, Homework, Live Classes, Results)
+- [ ] **Phase 4:** Fees, Payments Integration, Private S3 Assets & Email Notifications
+- [ ] **Phase 5:** Automated QA, Security Hardening & AWS Production Deployment
 
 ---
 
 <div align="center">
 
-**Creative Classes — Building Strong Foundations. Creating Bright Futures.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F47B35,50:1E3A5F,100:142B4A&height=110&section=footer&text=Building%20Strong%20Foundations.%20Creating%20Bright%20Futures.&fontSize=19&fontColor=FFFFFF&fontAlignY=70" alt="Creative Classes Footer" width="100%" />
+
+**Made with ❤️ for Creative Classes, Dighi, Pune**
 
 </div>
